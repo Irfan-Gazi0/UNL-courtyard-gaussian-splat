@@ -140,3 +140,9 @@ pixel layout.
 
 Built with gsplat, Difix3D+ (NVIDIA), Depth Anything V2, SegFormer, COLMAP, splat-transform (PlayCanvas) and
 Spark (World Labs). Each keeps its own licence.
+
+## Licence
+
+- Code: [MIT](LICENSE).
+- Splat, GIFs and images of the scene: [CC BY 4.0](LICENSE-DATA). You can reuse them with credit.
+- `difix_offpath/Difix3D` is NVIDIA's code, under its own licence.

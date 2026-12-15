@@ -1,0 +1,18 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Irfan-Gazi0
+
+This licence covers the 3D scene data and media in this repository, not the code:
+
+  - docs/courtyard.spz (the Gaussian Splat of the courtyard)
+  - docs/media/ (GIFs)
+  - images (*.jpg) and other renders of the scene
+
+You may share and adapt this material for any purpose, including commercially,
+as long as you give appropriate credit, link to the licence, and say if you
+made changes.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The code in this repository is under the MIT License (see LICENSE).
+Third-party code (difix_offpath/Difix3D, a git submodule) keeps its own licence.
