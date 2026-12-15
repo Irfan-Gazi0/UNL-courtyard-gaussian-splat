@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Courtyard Gaussian Splat: live viewer</title>
+<style>
+  :root { --fg: #f4f4f2; --dim: rgba(244,244,242,.62); --glass: rgba(18,20,24,.58); --line: rgba(255,255,255,.14); --accent: #7fd49a; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #0d0f12; color: var(--fg); overflow: hidden;
+    font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  canvas { display: block; width: 100vw; height: 100vh; touch-action: none; outline: none; }
+  .panel { position: fixed; background: var(--glass); border: 1px solid var(--line); border-radius: 12px;
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+  #title { top: 16px; left: 16px; padding: 12px 16px; max-width: 340px; }
+  #title h1 { margin: 0 0 2px; font-size: 16px; font-weight: 650; letter-spacing: .01em; }
+  #title p { margin: 0; color: var(--dim); font-size: 12.5px; }
+  #help { top: 16px; right: 16px; padding: 10px 14px; font-size: 12px; color: var(--dim); }
+  #help b { color: var(--fg); font-weight: 600; }
+  #help kbd { font: 11px ui-monospace, Menlo, monospace; padding: 1px 5px; border: 1px solid var(--line);
+    border-radius: 4px; color: var(--fg); }
+  #bar { left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%);
+    display: flex; gap: 6px; padding: 6px; max-width: calc(100vw - 24px); overflow-x: auto; scrollbar-width: none; }
+  #bar::-webkit-scrollbar { display: none; }
+  button { flex: none; font: inherit; font-size: 13px; color: var(--fg); background: transparent; border: 0;
+    border-radius: 8px; padding: 8px 12px; cursor: pointer; white-space: nowrap; }
+  button:hover { background: rgba(255,255,255,.09); }
+  button.on { background: rgba(255,255,255,.16); }
+  #tour { font-weight: 600; color: #0d0f12; background: var(--accent); }
+  #tour:hover { filter: brightness(1.08); }
+  #tour.on { background: #f0c46a; }
+  #load { position: fixed; inset: 0; display: grid; place-items: center; background: #0d0f12; transition: opacity .6s; z-index: 5; }
+  #load.done { opacity: 0; pointer-events: none; }
+  #load .box { width: min(320px, 80vw); text-align: center; }
+  #load .track { height: 4px; background: var(--line); border-radius: 2px; overflow: hidden; margin: 14px 0 8px; }
+  #load .fill { height: 100%; width: 0; background: var(--accent); transition: width .15s; }
+  #load small { color: var(--dim); }
+  @media (max-width: 640px) { #help { display: none; } #title { right: 16px; max-width: none; } }
+</style>
+<script type="importmap">
+{ "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/",
+    "@sparkjsdev/spark": "https://sparkjs.dev/releases/spark/2.4.0/spark.module.js"
+} }
+</script>
+</head>
+<body>
+<div id="load"><div class="box">
+  <div>Loading the courtyard splat</div>
+  <div class="track"><div class="fill" id="fill"></div></div>
+  <small id="pct">0 MB</small>
+</div></div>
+
+<div id="title" class="panel">
+  <h1>Courtyard, 3D Gaussian Splat</h1>
+  <p>2.18 million splats, trained from 1617 phone photos with depth and normal priors, sky model and Difix views.</p>
+</div>
+<div id="help" class="panel">
+  <b>Drag</b> look &nbsp; <b>Right-drag</b> move &nbsp; <b>Scroll</b> forward<br>
+  <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> walk &nbsp; <kbd>R</kbd><kbd>F</kbd> up / down &nbsp; <kbd>Shift</kbd> fast
+</div>
+<div id="bar" class="panel"><button id="tour">▶ Tour</button></div>
+
+<script type="module">
+import * as THREE from "three";
+import { SparkRenderer, SplatMesh, SparkControls } from "@sparkjsdev/spark";
+
+// Ground plane from retrain_priors/data/plane.npy: [normal (3), point on ground (3)].
+// The splat was rotated 180 degrees about X for three.js (y up), so flip y and z here too.
+const PLANE = [-7.53116591e-03, -9.99853746e-01, 1.53547331e-02, 7.75284910e+00, -2.53342628e-01, 3.53201222e+00];
+const flip = (x, y, z) => new THREE.Vector3(x, -y, -z);
+const UP = flip(...PLANE.slice(0, 3)).normalize();
+const P0 = flip(...PLANE.slice(3));
+// Floor basis, built the same way as showcase/render_video.py (before the flip, axis 0 is the smallest).
+const E1 = new THREE.Vector3(1, 0, 0).addScaledVector(UP, -UP.x).normalize();
+const E2 = new THREE.Vector3().crossVectors(UP, E1);
+
+// Poses [u, v, h, yaw, pitch]: u, v on the ground, h above it, angles in degrees. From showcase/shots_views.json.
+const TOUR = [
+  { s: 9, a: [-1.5, 1.0, 0.35, -157, 0], b: [-6.5, -1.0, 0.35, -160, 0] },
+  { s: 8, a: [-13.5, -2.4, 0.35, -50, 2], b: [-10.5, -1.5, 0.35, -82, 2] },
+  { s: 9, a: [-4.3, -3.6, 0.3, -153, -2], b: [-7.8, -5.1, 0.3, -153, -1] },
+  { s: 8, a: [-0.5, -3.0, 0.35, 70, -1], b: [0.0, -2.2, 0.35, 102, -1] },
+  { s: 9, a: [-14.8, -8.5, 0.35, 28, -3], b: [-10.6, -6.8, 0.35, 28, -3] },
+  { s: 8, a: [-16.0, -4.2, 0.35, -158, 0], b: [-17.7, -4.9, 0.35, -146, 0] },
+  { s: 9, a: [-11.4, -3.8, 0.3, 22, -5], b: [-8.0, -2.4, 1.2, 22, -8] },
+  { s: 10, a: [-4.6, -0.6, 0.35, -154, 0], b: [-5.4, -1.2, 1.5, -150, -7] },
+];
+const VIEWS = [
+  ["Lawn path", [-1.5, 1.0, 0.35, -157, 0]],
+  ["Above the lawn", [-5.4, -1.2, 1.5, -150, -7]],
+  ["Tower", [-13.5, -2.4, 0.35, -50, 2]],
+  ["Walkway", [-4.3, -3.6, 0.3, -153, -2]],
+  ["Brick building", [-0.5, -3.0, 0.35, 70, -1]],
+  ["Entrance steps", [-16.0, -4.2, 0.35, -158, 0]],
+  ["Skyline", [-9.4, -3.6, 2.5, 25, -14]],
+];
+
+const HFOV = 70, MAX_VFOV = 75;
+const renderer = new THREE.WebGLRenderer({ antialias: false });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(50, 1, 0.02, 10000);
+camera.up.copy(UP);
+scene.add(new SparkRenderer({ renderer }));
+
+function resize() {
+  const w = innerWidth, h = innerHeight, aspect = w / h;
+  const vfov = 2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(HFOV) / 2) / aspect);
+  camera.fov = Math.min(THREE.MathUtils.radToDeg(vfov), MAX_VFOV);
+  camera.aspect = aspect; camera.updateProjectionMatrix();
+  renderer.setSize(w, h, false);
+}
+addEventListener("resize", resize); resize();
+
+// Same camera model as render_video.py viewmat().
+const tmpQ = new THREE.PerspectiveCamera(); tmpQ.up.copy(UP); // a camera looks down -z, as lookAt expects
+function poseToCam(p) {
+  const [u, v, h, yaw, pitch] = p, y = THREE.MathUtils.degToRad(yaw), t = THREE.MathUtils.degToRad(pitch);
+  const eye = P0.clone().addScaledVector(E1, u).addScaledVector(E2, v).addScaledVector(UP, h);
+  const f = E1.clone().multiplyScalar(Math.cos(y)).addScaledVector(E2, Math.sin(y))
+    .multiplyScalar(Math.cos(t)).addScaledVector(UP, Math.sin(t));
+  tmpQ.position.copy(eye); tmpQ.lookAt(eye.clone().add(f));
+  return { pos: eye, quat: tmpQ.quaternion.clone() };
+}
+const ease = (t) => t * t * (3 - 2 * t);
+const lerpPose = (a, b, t) => a.map((x, i) => x + (b[i] - x) * ease(t));
+function setCam(c) { camera.position.copy(c.pos); camera.quaternion.copy(c.quat); }
+
+// Camera animations: a queue of segments; each is a function of t in [0, 1] that returns a camera.
+let anim = null; // { segs: [{dur, at(t)}], i, t0, loop }
+function flyTo(pose, dur = 1.4) {
+  const from = { pos: camera.position.clone(), quat: camera.quaternion.clone() }, to = poseToCam(pose);
+  return { dur, at: (t) => { const k = ease(t);
+    return { pos: from.pos.clone().lerp(to.pos, k), quat: from.quat.clone().slerp(to.quat, k) }; } };
+}
+function play(segs, loop = false) { anim = { segs, i: 0, t0: performance.now(), loop }; }
+function stop() { anim = null; tourBtn.classList.remove("on"); tourBtn.textContent = "▶ Tour"; }
+
+function tourSegs(startAt = 0) {
+  const segs = [];
+  TOUR.forEach((s, k) => {
+    if (k < startAt) return;
+    let fromCam = null; // fly in from wherever the camera is when this segment starts
+    segs.push({ dur: 1.4, at: (t) => {
+      if (!fromCam) fromCam = { pos: camera.position.clone(), quat: camera.quaternion.clone() };
+      const to = poseToCam(s.a), e = ease(t);
+      return { pos: fromCam.pos.clone().lerp(to.pos, e), quat: fromCam.quat.clone().slerp(to.quat, e) }; } });
+    segs.push({ dur: s.s, at: (t) => poseToCam(lerpPose(s.a, s.b, t)) });
+  });
+  return segs;
+}
+
+const bar = document.getElementById("bar"), tourBtn = document.getElementById("tour");
+const viewBtns = VIEWS.map(([name, pose]) => {
+  const b = document.createElement("button"); b.textContent = name;
+  b.onclick = () => { stop(); viewBtns.forEach((x) => x.classList.toggle("on", x === b)); play([flyTo(pose)]); };
+  bar.appendChild(b); return b;
+});
+tourBtn.onclick = () => {
+  if (anim && tourBtn.classList.contains("on")) return stop();
+  viewBtns.forEach((x) => x.classList.remove("on"));
+  play(tourSegs(), true); tourBtn.classList.add("on"); tourBtn.textContent = "■ Stop";
+};
+
+// Any direct input takes the camera back from an animation.
+const canvas = renderer.domElement;
+const userTakesOver = () => { if (anim) { stop(); viewBtns.forEach((x) => x.classList.remove("on")); } };
+canvas.addEventListener("pointerdown", userTakesOver);
+canvas.addEventListener("wheel", userTakesOver, { passive: true });
+addEventListener("keydown", (e) => { if (/^Key[WASDRFQE]$|^Arrow/.test(e.code)) userTakesOver(); });
+
+const controls = new SparkControls({ canvas });
+controls.fpsMovement.moveSpeed = 2.0;
+
+setCam(poseToCam(VIEWS[0][1]));
+
+// Load with a progress bar.
+const fill = document.getElementById("fill"), pct = document.getElementById("pct");
+const splat = new SplatMesh({
+  url: "courtyard.spz",
+  onProgress: (e) => {
+    const mb = (e.loaded / 1e6).toFixed(1);
+    if (e.total) { fill.style.width = (100 * e.loaded / e.total).toFixed(1) + "%"; pct.textContent = `${mb} / ${(e.total / 1e6).toFixed(1)} MB`; }
+    else pct.textContent = `${mb} MB`;
+  },
+});
+scene.add(splat);
+splat.initialized.then(() => {
+  document.getElementById("load").classList.add("done");
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) tourBtn.click();
+}).catch((err) => { pct.textContent = "Could not load courtyard.spz: " + err; });
+
+renderer.setAnimationLoop(() => {
+  if (anim) {
+    const seg = anim.segs[anim.i], t = (performance.now() - anim.t0) / 1000 / seg.dur;
+    setCam(seg.at(Math.min(t, 1)));
+    if (t >= 1) {
+      anim.i++; anim.t0 = performance.now();
+      if (anim.i >= anim.segs.length) { if (anim.loop) anim.segs = tourSegs(), anim.i = 0; else anim = null; }
+    }
+  } else {
+    controls.update(camera);
+  }
+  renderer.render(scene, camera);
+});
+</script>
+</body>
+</html>

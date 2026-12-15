@@ -1,0 +1,9 @@
+low opacity      removed   143125
+crop box         64.6 x 54.3 units, 5.0 below to 15.0 above the floor
+outside crop     removed    11061
+background       kept        0 splats beyond 1e+30 units (only the opacity test applies)
+oversized        removed       46
+needles          removed    11727
+isolated         removed     2972
+small clusters   removed     8809
+kept 1702185 of 1879925 (90.5%)

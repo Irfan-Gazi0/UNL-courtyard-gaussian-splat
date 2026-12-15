@@ -1,0 +1,8 @@
+[
+ {"neutral": true, "seconds": 9, "from": [-2.0, 0.9, 0.3, -157, 0], "to": [-6.5, -1.0, 0.3, -157, 0], "before": ["No problem here", "The photos were taken along this path"], "after": ["Still looks about the same", "The retrain kept the quality on this path"]},
+ {"seconds": 10, "from": [-3.9, 0.3, 0.3, -157, 0], "to": [-3.9, 0.3, 2.5, -157, -15], "before": ["Brick building on the right smears", "No photos from up here, so its depth was wrong"], "after": ["Building has clean, straight edges", "Depth maps put its surfaces at the right distance"]},
+ {"seconds": 13, "from": [1.6, 1.2, 1.0, -145, -5], "to": [5.4, 2.1, 2.0, -149, -9], "before": ["Haze covers the buildings", "Sky-coloured splats float in front of them"], "after": ["Haze is mostly gone", "Sky is now separate, in a dome behind the scene"]},
+ {"seconds": 10, "from": [-18.9, -7.8, 0.5, 15, 0], "to": [-18.9, -7.8, 2.5, 22, -14], "before": ["Rooftops and skyline fade into the sky", "Sky and buildings were mixed together"], "after": ["Rooftops and skyline are clear", "Sky masks keep the sky out of the buildings"]},
+ {"seconds": 10, "from": [-11.9, -4.8, 1.2, 37, -6], "to": [-9.4, -3.6, 2.5, 25, -14], "before": ["Parking lot and far street break up", "No photos showed them from this height"], "after": ["Cars and street are easier to make out", "Trained on extra views, cleaned up by Difix AI"]},
+ {"seconds": 9, "from": [-9.4, -1.8, 2.5, -174, -15], "to": [-10.4, -2.4, 2.1, -172, -12], "before": ["Brick wall and roof edge are smeared", "Wrong depth shows when the camera leaves the path"], "after": ["Wall is solid, roof edge is sharp", "Fixed by depth maps and extra views. Trees still blurry"]}
+]

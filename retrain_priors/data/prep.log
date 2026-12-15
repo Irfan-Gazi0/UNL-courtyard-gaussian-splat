@@ -1,0 +1,37 @@
+reading COLMAP model...
+1617 images, 1,301,178 points
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+50/1617  fitted 50  median rel err 0.092
+100/1617  fitted 99  median rel err 0.092
+150/1617  fitted 149  median rel err 0.076
+200/1617  fitted 199  median rel err 0.051
+250/1617  fitted 249  median rel err 0.040
+300/1617  fitted 299  median rel err 0.036
+350/1617  fitted 349  median rel err 0.035
+400/1617  fitted 399  median rel err 0.034
+450/1617  fitted 449  median rel err 0.033
+500/1617  fitted 499  median rel err 0.030
+550/1617  fitted 549  median rel err 0.028
+600/1617  fitted 599  median rel err 0.027
+650/1617  fitted 649  median rel err 0.027
+700/1617  fitted 699  median rel err 0.027
+750/1617  fitted 749  median rel err 0.026
+800/1617  fitted 799  median rel err 0.025
+850/1617  fitted 849  median rel err 0.026
+900/1617  fitted 899  median rel err 0.027
+950/1617  fitted 948  median rel err 0.027
+1000/1617  fitted 998  median rel err 0.027
+1050/1617  fitted 1048  median rel err 0.027
+1100/1617  fitted 1098  median rel err 0.027
+1150/1617  fitted 1148  median rel err 0.028
+1200/1617  fitted 1198  median rel err 0.029
+1250/1617  fitted 1248  median rel err 0.029
+1300/1617  fitted 1298  median rel err 0.028
+1350/1617  fitted 1348  median rel err 0.028
+1400/1617  fitted 1397  median rel err 0.029
+1450/1617  fitted 1446  median rel err 0.028
+1500/1617  fitted 1489  median rel err 0.028
+1550/1617  fitted 1531  median rel err 0.028
+1600/1617  fitted 1575  median rel err 0.028
+done: 1592/1617 depth maps fitted; median rel err 0.028

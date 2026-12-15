@@ -1,0 +1,4 @@
+[submodule "difix_offpath/Difix3D"]
+	path = difix_offpath/Difix3D
+	url = https://github.com/nv-tlabs/Difix3D.git
+	ignore = dirty

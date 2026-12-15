@@ -1,0 +1,742 @@
+photos 1617 train / 0 held out; scene scale 14.50
+normalised: 1 unit = 6.657 world units; extent 2.18
+pseudo-views: 0
+init from ../clean_20261207-163024/step-000050000.ckpt/splat.ply: 1,999,022 splats
+step 500/30000  splats 1,999,022  photo 0.1578  alpha 0.0359  depth 0.5084  0.046s/step  eta(stop) 11.0 min
+step 1000/30000  splats 2,000,000  photo 0.1602  alpha 0.0237  depth 0.4722  0.046s/step  eta(stop) 10.7 min
+step 1500/30000  splats 2,000,000  photo 0.1621  alpha 0.0148  depth 0.4781  normal 0.8961  normal_prior 0.4941  0.050s/step  eta(stop) 11.2 min
+step 2000/30000  splats 2,000,000  photo 0.1543  alpha 0.0098  depth 0.3378  normal 0.8718  normal_prior 0.4876  0.051s/step  eta(stop) 11.2 min
+step 2500/30000  splats 2,000,000  photo 0.1587  alpha 0.0073  depth 0.3608  normal 0.8532  normal_prior 0.4857  0.053s/step  eta(stop) 11.0 min
+step 3000/30000  splats 2,000,000  photo 0.1562  alpha 0.0052  depth 0.3532  normal 0.8307  normal_prior 0.4612  0.053s/step  eta(stop) 10.7 min
+step 3500/30000  splats 2,000,000  photo 0.1561  alpha 0.0052  depth 0.2782  normal 0.8116  normal_prior 0.4645  0.054s/step  eta(stop) 10.3 min
+step 4000/30000  splats 2,000,000  photo 0.1486  alpha 0.0030  depth 0.2571  normal 0.7927  normal_prior 0.4694  0.054s/step  eta(stop) 9.9 min
+step 4500/30000  splats 2,000,000  photo 0.1538  alpha 0.0024  depth 0.2575  normal 0.8013  normal_prior 0.4759  0.055s/step  eta(stop) 9.5 min
+step 5000/30000  splats 2,000,000  photo 0.1469  alpha 0.0028  depth 0.2356  normal 0.7913  normal_prior 0.4624  0.055s/step  eta(stop) 9.1 min
+step 5500/30000  splats 2,000,000  photo 0.1548  alpha 0.0030  depth 0.2336  normal 0.7848  normal_prior 0.4647  0.055s/step  eta(stop) 8.7 min
+step 6000/30000  splats 2,000,000  photo 0.1501  alpha 0.0021  depth 0.2117  normal 0.7647  normal_prior 0.4409  0.055s/step  eta(stop) 8.3 min
+step 6500/30000  splats 2,000,000  photo 0.1524  alpha 0.0024  depth 0.2291  normal 0.7628  normal_prior 0.4636  0.055s/step  eta(stop) 7.8 min
+step 7000/30000  splats 2,000,000  photo 0.1526  alpha 0.0025  depth 0.2083  normal 0.7572  normal_prior 0.4517  0.056s/step  eta(stop) 7.4 min
+step 7500/30000  splats 2,000,000  photo 0.1513  alpha 0.0021  depth 0.1871  normal 0.7423  normal_prior 0.4440  0.056s/step  eta(stop) 7.0 min
+step 8000/30000  splats 2,000,000  photo 0.1530  alpha 0.0023  depth 0.2278  normal 0.7483  normal_prior 0.4412  0.056s/step  eta(stop) 6.5 min
+step 8500/30000  splats 2,000,000  photo 0.1416  alpha 0.0021  depth 0.1676  normal 0.7391  normal_prior 0.4340  0.056s/step  eta(stop) 6.0 min
+step 9000/30000  splats 2,000,000  photo 0.1507  alpha 0.0020  depth 0.1971  normal 0.7320  normal_prior 0.4351  0.056s/step  eta(stop) 5.6 min
+step 9500/30000  splats 2,000,000  photo 0.1527  alpha 0.0015  depth 0.2156  normal 0.7436  normal_prior 0.4406  0.056s/step  eta(stop) 5.1 min
+step 10000/30000  splats 2,000,000  photo 0.1517  alpha 0.0020  depth 0.1816  normal 0.7292  normal_prior 0.4493  0.056s/step  eta(stop) 4.7 min
+step 10500/30000  splats 2,000,000  photo 0.1483  alpha 0.0018  depth 0.1957  normal 0.7301  normal_prior 0.4537  0.056s/step  eta(stop) 4.2 min
+step 11000/30000  splats 2,000,000  photo 0.1493  alpha 0.0022  depth 0.1976  normal 0.7349  normal_prior 0.4390  0.056s/step  eta(stop) 3.7 min
+step 11500/30000  splats 2,000,000  photo 0.1521  alpha 0.0022  depth 0.1948  normal 0.7271  normal_prior 0.4334  0.056s/step  eta(stop) 3.3 min
+step 12000/30000  splats 2,000,000  photo 0.1507  alpha 0.0017  depth 0.1709  normal 0.7219  normal_prior 0.4274  0.056s/step  eta(stop) 2.8 min
+step 12500/30000  splats 2,000,000  photo 0.1494  alpha 0.0018  depth 0.1993  normal 0.7166  normal_prior 0.4389  0.056s/step  eta(stop) 2.4 min
+step 13000/30000  splats 2,000,000  photo 0.1478  alpha 0.0020  depth 0.1977  normal 0.7151  normal_prior 0.4353  0.056s/step  eta(stop) 1.9 min
+step 13500/30000  splats 2,000,000  photo 0.1467  alpha 0.0016  depth 0.1841  normal 0.7106  normal_prior 0.4414  0.057s/step  eta(stop) 1.4 min
+step 14000/30000  splats 2,000,000  photo 0.1463  alpha 0.0022  depth 0.1793  normal 0.7222  normal_prior 0.4471  0.057s/step  eta(stop) 0.9 min
+step 14500/30000  splats 2,000,000  photo 0.1524  alpha 0.0015  depth 0.1932  normal 0.7084  normal_prior 0.4301  0.057s/step  eta(stop) 0.5 min
+step 15000/30000  splats 2,000,000  photo 0.1515  alpha 0.0020  depth 0.1840  normal 0.7268  normal_prior 0.4376  0.057s/step  eta(stop) 0.0 min
+saved work/run_full/ckpt_015000.pt (1,997,502 splats in PLY)
+/home/igazi2/miniforge3/envs/gsplat/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/igazi2/miniforge3/envs/gsplat/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+held-out photos: PSNR (colour fit) all nan, non-sky nan
+open floor cells: 325
+position 1/16 done
+position 2/16 done
+position 3/16 done
+position 4/16 done
+position 5/16 done
+position 6/16 done
+position 7/16 done
+position 8/16 done
+position 9/16 done
+position 10/16 done
+position 11/16 done
+position 12/16 done
+position 13/16 done
+position 14/16 done
+position 15/16 done
+position 16/16 done
+wrote 288 renders to work/pseudo1_full/renders
+/home/igazi2/Desktop/Outputs/difix_offpath/venv/lib/python3.11/site-packages/diffusers/utils/outputs.py:63: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/nvidia/difix: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+Keyword arguments {'trust_remote_code': True} are not expected by DifixPipeline and will be ignored.
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]/home/igazi2/Desktop/Outputs/difix_offpath/venv/lib/python3.11/site-packages/diffusers/utils/outputs.py:63: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+Loading pipeline components...:  20%|██        | 1/5 [00:00<00:00,  4.28it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:00<00:00, 10.20it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:00<00:00, 12.07it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:00<00:00, 10.59it/s]
+You have disabled the safety checker for <class 'pipeline_difix.DifixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+1/288 p00_h0.6_y0.png
+2/288 p00_h0.6_y1.png
+3/288 p00_h0.6_y2.png
+4/288 p00_h0.6_y3.png
+5/288 p00_h0.6_y4.png
+6/288 p00_h0.6_y5.png
+7/288 p00_h1.5_y0.png
+8/288 p00_h1.5_y1.png
+9/288 p00_h1.5_y2.png
+10/288 p00_h1.5_y3.png
+11/288 p00_h1.5_y4.png
+12/288 p00_h1.5_y5.png
+13/288 p00_h2.5_y0.png
+14/288 p00_h2.5_y1.png
+15/288 p00_h2.5_y2.png
+16/288 p00_h2.5_y3.png
+17/288 p00_h2.5_y4.png
+18/288 p00_h2.5_y5.png
+19/288 p01_h0.6_y0.png
+20/288 p01_h0.6_y1.png
+21/288 p01_h0.6_y2.png
+22/288 p01_h0.6_y3.png
+23/288 p01_h0.6_y4.png
+24/288 p01_h0.6_y5.png
+25/288 p01_h1.5_y0.png
+26/288 p01_h1.5_y1.png
+27/288 p01_h1.5_y2.png
+28/288 p01_h1.5_y3.png
+29/288 p01_h1.5_y4.png
+30/288 p01_h1.5_y5.png
+31/288 p01_h2.5_y0.png
+32/288 p01_h2.5_y1.png
+33/288 p01_h2.5_y2.png
+34/288 p01_h2.5_y3.png
+35/288 p01_h2.5_y4.png
+36/288 p01_h2.5_y5.png
+37/288 p02_h0.6_y0.png
+38/288 p02_h0.6_y1.png
+39/288 p02_h0.6_y2.png
+40/288 p02_h0.6_y3.png
+41/288 p02_h0.6_y4.png
+42/288 p02_h0.6_y5.png
+43/288 p02_h1.5_y0.png
+44/288 p02_h1.5_y1.png
+45/288 p02_h1.5_y2.png
+46/288 p02_h1.5_y3.png
+47/288 p02_h1.5_y4.png
+48/288 p02_h1.5_y5.png
+49/288 p02_h2.5_y0.png
+50/288 p02_h2.5_y1.png
+51/288 p02_h2.5_y2.png
+52/288 p02_h2.5_y3.png
+53/288 p02_h2.5_y4.png
+54/288 p02_h2.5_y5.png
+55/288 p03_h0.6_y0.png
+56/288 p03_h0.6_y1.png
+57/288 p03_h0.6_y2.png
+58/288 p03_h0.6_y3.png
+59/288 p03_h0.6_y4.png
+60/288 p03_h0.6_y5.png
+61/288 p03_h1.5_y0.png
+62/288 p03_h1.5_y1.png
+63/288 p03_h1.5_y2.png
+64/288 p03_h1.5_y3.png
+65/288 p03_h1.5_y4.png
+66/288 p03_h1.5_y5.png
+67/288 p03_h2.5_y0.png
+68/288 p03_h2.5_y1.png
+69/288 p03_h2.5_y2.png
+70/288 p03_h2.5_y3.png
+71/288 p03_h2.5_y4.png
+72/288 p03_h2.5_y5.png
+73/288 p04_h0.6_y0.png
+74/288 p04_h0.6_y1.png
+75/288 p04_h0.6_y2.png
+76/288 p04_h0.6_y3.png
+77/288 p04_h0.6_y4.png
+78/288 p04_h0.6_y5.png
+79/288 p04_h1.5_y0.png
+80/288 p04_h1.5_y1.png
+81/288 p04_h1.5_y2.png
+82/288 p04_h1.5_y3.png
+83/288 p04_h1.5_y4.png
+84/288 p04_h1.5_y5.png
+85/288 p04_h2.5_y0.png
+86/288 p04_h2.5_y1.png
+87/288 p04_h2.5_y2.png
+88/288 p04_h2.5_y3.png
+89/288 p04_h2.5_y4.png
+90/288 p04_h2.5_y5.png
+91/288 p05_h0.6_y0.png
+92/288 p05_h0.6_y1.png
+93/288 p05_h0.6_y2.png
+94/288 p05_h0.6_y3.png
+95/288 p05_h0.6_y4.png
+96/288 p05_h0.6_y5.png
+97/288 p05_h1.5_y0.png
+98/288 p05_h1.5_y1.png
+99/288 p05_h1.5_y2.png
+100/288 p05_h1.5_y3.png
+101/288 p05_h1.5_y4.png
+102/288 p05_h1.5_y5.png
+103/288 p05_h2.5_y0.png
+104/288 p05_h2.5_y1.png
+105/288 p05_h2.5_y2.png
+106/288 p05_h2.5_y3.png
+107/288 p05_h2.5_y4.png
+108/288 p05_h2.5_y5.png
+109/288 p06_h0.6_y0.png
+110/288 p06_h0.6_y1.png
+111/288 p06_h0.6_y2.png
+112/288 p06_h0.6_y3.png
+113/288 p06_h0.6_y4.png
+114/288 p06_h0.6_y5.png
+115/288 p06_h1.5_y0.png
+116/288 p06_h1.5_y1.png
+117/288 p06_h1.5_y2.png
+118/288 p06_h1.5_y3.png
+119/288 p06_h1.5_y4.png
+120/288 p06_h1.5_y5.png
+121/288 p06_h2.5_y0.png
+122/288 p06_h2.5_y1.png
+123/288 p06_h2.5_y2.png
+124/288 p06_h2.5_y3.png
+125/288 p06_h2.5_y4.png
+126/288 p06_h2.5_y5.png
+127/288 p07_h0.6_y0.png
+128/288 p07_h0.6_y1.png
+129/288 p07_h0.6_y2.png
+130/288 p07_h0.6_y3.png
+131/288 p07_h0.6_y4.png
+132/288 p07_h0.6_y5.png
+133/288 p07_h1.5_y0.png
+134/288 p07_h1.5_y1.png
+135/288 p07_h1.5_y2.png
+136/288 p07_h1.5_y3.png
+137/288 p07_h1.5_y4.png
+138/288 p07_h1.5_y5.png
+139/288 p07_h2.5_y0.png
+140/288 p07_h2.5_y1.png
+141/288 p07_h2.5_y2.png
+142/288 p07_h2.5_y3.png
+143/288 p07_h2.5_y4.png
+144/288 p07_h2.5_y5.png
+145/288 p08_h0.6_y0.png
+146/288 p08_h0.6_y1.png
+147/288 p08_h0.6_y2.png
+148/288 p08_h0.6_y3.png
+149/288 p08_h0.6_y4.png
+150/288 p08_h0.6_y5.png
+151/288 p08_h1.5_y0.png
+152/288 p08_h1.5_y1.png
+153/288 p08_h1.5_y2.png
+154/288 p08_h1.5_y3.png
+155/288 p08_h1.5_y4.png
+156/288 p08_h1.5_y5.png
+157/288 p08_h2.5_y0.png
+158/288 p08_h2.5_y1.png
+159/288 p08_h2.5_y2.png
+160/288 p08_h2.5_y3.png
+161/288 p08_h2.5_y4.png
+162/288 p08_h2.5_y5.png
+163/288 p09_h0.6_y0.png
+164/288 p09_h0.6_y1.png
+165/288 p09_h0.6_y2.png
+166/288 p09_h0.6_y3.png
+167/288 p09_h0.6_y4.png
+168/288 p09_h0.6_y5.png
+169/288 p09_h1.5_y0.png
+170/288 p09_h1.5_y1.png
+171/288 p09_h1.5_y2.png
+172/288 p09_h1.5_y3.png
+173/288 p09_h1.5_y4.png
+174/288 p09_h1.5_y5.png
+175/288 p09_h2.5_y0.png
+176/288 p09_h2.5_y1.png
+177/288 p09_h2.5_y2.png
+178/288 p09_h2.5_y3.png
+179/288 p09_h2.5_y4.png
+180/288 p09_h2.5_y5.png
+181/288 p10_h0.6_y0.png
+182/288 p10_h0.6_y1.png
+183/288 p10_h0.6_y2.png
+184/288 p10_h0.6_y3.png
+185/288 p10_h0.6_y4.png
+186/288 p10_h0.6_y5.png
+187/288 p10_h1.5_y0.png
+188/288 p10_h1.5_y1.png
+189/288 p10_h1.5_y2.png
+190/288 p10_h1.5_y3.png
+191/288 p10_h1.5_y4.png
+192/288 p10_h1.5_y5.png
+193/288 p10_h2.5_y0.png
+194/288 p10_h2.5_y1.png
+195/288 p10_h2.5_y2.png
+196/288 p10_h2.5_y3.png
+197/288 p10_h2.5_y4.png
+198/288 p10_h2.5_y5.png
+199/288 p11_h0.6_y0.png
+200/288 p11_h0.6_y1.png
+201/288 p11_h0.6_y2.png
+202/288 p11_h0.6_y3.png
+203/288 p11_h0.6_y4.png
+204/288 p11_h0.6_y5.png
+205/288 p11_h1.5_y0.png
+206/288 p11_h1.5_y1.png
+207/288 p11_h1.5_y2.png
+208/288 p11_h1.5_y3.png
+209/288 p11_h1.5_y4.png
+210/288 p11_h1.5_y5.png
+211/288 p11_h2.5_y0.png
+212/288 p11_h2.5_y1.png
+213/288 p11_h2.5_y2.png
+214/288 p11_h2.5_y3.png
+215/288 p11_h2.5_y4.png
+216/288 p11_h2.5_y5.png
+217/288 p12_h0.6_y0.png
+218/288 p12_h0.6_y1.png
+219/288 p12_h0.6_y2.png
+220/288 p12_h0.6_y3.png
+221/288 p12_h0.6_y4.png
+222/288 p12_h0.6_y5.png
+223/288 p12_h1.5_y0.png
+224/288 p12_h1.5_y1.png
+225/288 p12_h1.5_y2.png
+226/288 p12_h1.5_y3.png
+227/288 p12_h1.5_y4.png
+228/288 p12_h1.5_y5.png
+229/288 p12_h2.5_y0.png
+230/288 p12_h2.5_y1.png
+231/288 p12_h2.5_y2.png
+232/288 p12_h2.5_y3.png
+233/288 p12_h2.5_y4.png
+234/288 p12_h2.5_y5.png
+235/288 p13_h0.6_y0.png
+236/288 p13_h0.6_y1.png
+237/288 p13_h0.6_y2.png
+238/288 p13_h0.6_y3.png
+239/288 p13_h0.6_y4.png
+240/288 p13_h0.6_y5.png
+241/288 p13_h1.5_y0.png
+242/288 p13_h1.5_y1.png
+243/288 p13_h1.5_y2.png
+244/288 p13_h1.5_y3.png
+245/288 p13_h1.5_y4.png
+246/288 p13_h1.5_y5.png
+247/288 p13_h2.5_y0.png
+248/288 p13_h2.5_y1.png
+249/288 p13_h2.5_y2.png
+250/288 p13_h2.5_y3.png
+251/288 p13_h2.5_y4.png
+252/288 p13_h2.5_y5.png
+253/288 p14_h0.6_y0.png
+254/288 p14_h0.6_y1.png
+255/288 p14_h0.6_y2.png
+256/288 p14_h0.6_y3.png
+257/288 p14_h0.6_y4.png
+258/288 p14_h0.6_y5.png
+259/288 p14_h1.5_y0.png
+260/288 p14_h1.5_y1.png
+261/288 p14_h1.5_y2.png
+262/288 p14_h1.5_y3.png
+263/288 p14_h1.5_y4.png
+264/288 p14_h1.5_y5.png
+265/288 p14_h2.5_y0.png
+266/288 p14_h2.5_y1.png
+267/288 p14_h2.5_y2.png
+268/288 p14_h2.5_y3.png
+269/288 p14_h2.5_y4.png
+270/288 p14_h2.5_y5.png
+271/288 p15_h0.6_y0.png
+272/288 p15_h0.6_y1.png
+273/288 p15_h0.6_y2.png
+274/288 p15_h0.6_y3.png
+275/288 p15_h0.6_y4.png
+276/288 p15_h0.6_y5.png
+277/288 p15_h1.5_y0.png
+278/288 p15_h1.5_y1.png
+279/288 p15_h1.5_y2.png
+280/288 p15_h1.5_y3.png
+281/288 p15_h1.5_y4.png
+282/288 p15_h1.5_y5.png
+283/288 p15_h2.5_y0.png
+284/288 p15_h2.5_y1.png
+285/288 p15_h2.5_y2.png
+286/288 p15_h2.5_y3.png
+287/288 p15_h2.5_y4.png
+288/288 p15_h2.5_y5.png
+kept 242, dropped 46 (LPIPS threshold 0.304)
+photos 1617 train / 0 held out; scene scale 14.50
+normalised: 1 unit = 6.657 world units; extent 2.18
+pseudo-views: 242
+step 15500/30000  splats 2,000,000  photo 0.1473  alpha 0.0015  depth 0.1832  normal 0.7144  normal_prior 0.4482  pseudo 0.0365  0.051s/step  eta(stop) 5.5 min
+step 16000/30000  splats 2,000,000  photo 0.1476  alpha 0.0014  depth 0.1814  normal 0.7081  normal_prior 0.4528  pseudo 0.0358  0.049s/step  eta(stop) 4.9 min
+step 16500/30000  splats 2,000,000  photo 0.1482  alpha 0.0013  depth 0.1894  normal 0.7093  normal_prior 0.4503  pseudo 0.0344  0.050s/step  eta(stop) 4.5 min
+step 17000/30000  splats 2,000,000  photo 0.1514  alpha 0.0022  depth 0.2059  normal 0.7049  normal_prior 0.4412  pseudo 0.0333  0.050s/step  eta(stop) 4.1 min
+step 17500/30000  splats 2,000,000  photo 0.1494  alpha 0.0020  depth 0.1496  normal 0.6852  normal_prior 0.4065  pseudo 0.0332  0.049s/step  eta(stop) 3.7 min
+step 18000/30000  splats 2,000,000  photo 0.1498  alpha 0.0016  depth 0.1872  normal 0.7112  normal_prior 0.4482  pseudo 0.0328  0.049s/step  eta(stop) 3.3 min
+step 18500/30000  splats 2,000,000  photo 0.1432  alpha 0.0013  depth 0.1655  normal 0.7069  normal_prior 0.4350  pseudo 0.0324  0.050s/step  eta(stop) 2.9 min
+step 19000/30000  splats 2,000,000  photo 0.1498  alpha 0.0015  depth 0.1752  normal 0.6868  normal_prior 0.4241  pseudo 0.0323  0.050s/step  eta(stop) 2.5 min
+step 19500/30000  splats 2,000,000  photo 0.1494  alpha 0.0016  depth 0.2069  normal 0.6946  normal_prior 0.4135  pseudo 0.0314  0.049s/step  eta(stop) 2.1 min
+step 20000/30000  splats 2,000,000  photo 0.1498  alpha 0.0014  depth 0.1905  normal 0.6905  normal_prior 0.4052  pseudo 0.0315  0.050s/step  eta(stop) 1.7 min
+step 20500/30000  splats 2,000,000  photo 0.1474  alpha 0.0015  depth 0.1832  normal 0.7014  normal_prior 0.4333  pseudo 0.0318  0.050s/step  eta(stop) 1.2 min
+step 21000/30000  splats 2,000,000  photo 0.1456  alpha 0.0020  depth 0.1660  normal 0.6960  normal_prior 0.4335  pseudo 0.0314  0.050s/step  eta(stop) 0.8 min
+step 21500/30000  splats 2,000,000  photo 0.1461  alpha 0.0016  depth 0.1918  normal 0.6987  normal_prior 0.4344  pseudo 0.0313  0.049s/step  eta(stop) 0.4 min
+step 22000/30000  splats 2,000,000  photo 0.1466  alpha 0.0016  depth 0.1847  normal 0.6979  normal_prior 0.4233  pseudo 0.0310  0.050s/step  eta(stop) 0.0 min
+saved work/run_full/ckpt_022000.pt (1,968,979 splats in PLY)
+/home/igazi2/miniforge3/envs/gsplat/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/igazi2/miniforge3/envs/gsplat/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+held-out photos: PSNR (colour fit) all nan, non-sky nan
+open floor cells: 325
+position 1/16 done
+position 2/16 done
+position 3/16 done
+position 4/16 done
+position 5/16 done
+position 6/16 done
+position 7/16 done
+position 8/16 done
+position 9/16 done
+position 10/16 done
+position 11/16 done
+position 12/16 done
+position 13/16 done
+position 14/16 done
+position 15/16 done
+position 16/16 done
+wrote 288 renders to work/pseudo2_full/renders
+/home/igazi2/Desktop/Outputs/difix_offpath/venv/lib/python3.11/site-packages/diffusers/utils/outputs.py:63: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/nvidia/difix: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+Keyword arguments {'trust_remote_code': True} are not expected by DifixPipeline and will be ignored.
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]/home/igazi2/Desktop/Outputs/difix_offpath/venv/lib/python3.11/site-packages/diffusers/utils/outputs.py:63: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+Loading pipeline components...:  20%|██        | 1/5 [00:00<00:00,  4.29it/s]Loading pipeline components...:  80%|████████  | 4/5 [00:00<00:00, 11.41it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:00<00:00, 10.13it/s]
+You have disabled the safety checker for <class 'pipeline_difix.DifixPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+1/288 p00_h0.6_y0.png
+2/288 p00_h0.6_y1.png
+3/288 p00_h0.6_y2.png
+4/288 p00_h0.6_y3.png
+5/288 p00_h0.6_y4.png
+6/288 p00_h0.6_y5.png
+7/288 p00_h1.5_y0.png
+8/288 p00_h1.5_y1.png
+9/288 p00_h1.5_y2.png
+10/288 p00_h1.5_y3.png
+11/288 p00_h1.5_y4.png
+12/288 p00_h1.5_y5.png
+13/288 p00_h2.5_y0.png
+14/288 p00_h2.5_y1.png
+15/288 p00_h2.5_y2.png
+16/288 p00_h2.5_y3.png
+17/288 p00_h2.5_y4.png
+18/288 p00_h2.5_y5.png
+19/288 p01_h0.6_y0.png
+20/288 p01_h0.6_y1.png
+21/288 p01_h0.6_y2.png
+22/288 p01_h0.6_y3.png
+23/288 p01_h0.6_y4.png
+24/288 p01_h0.6_y5.png
+25/288 p01_h1.5_y0.png
+26/288 p01_h1.5_y1.png
+27/288 p01_h1.5_y2.png
+28/288 p01_h1.5_y3.png
+29/288 p01_h1.5_y4.png
+30/288 p01_h1.5_y5.png
+31/288 p01_h2.5_y0.png
+32/288 p01_h2.5_y1.png
+33/288 p01_h2.5_y2.png
+34/288 p01_h2.5_y3.png
+35/288 p01_h2.5_y4.png
+36/288 p01_h2.5_y5.png
+37/288 p02_h0.6_y0.png
+38/288 p02_h0.6_y1.png
+39/288 p02_h0.6_y2.png
+40/288 p02_h0.6_y3.png
+41/288 p02_h0.6_y4.png
+42/288 p02_h0.6_y5.png
+43/288 p02_h1.5_y0.png
+44/288 p02_h1.5_y1.png
+45/288 p02_h1.5_y2.png
+46/288 p02_h1.5_y3.png
+47/288 p02_h1.5_y4.png
+48/288 p02_h1.5_y5.png
+49/288 p02_h2.5_y0.png
+50/288 p02_h2.5_y1.png
+51/288 p02_h2.5_y2.png
+52/288 p02_h2.5_y3.png
+53/288 p02_h2.5_y4.png
+54/288 p02_h2.5_y5.png
+55/288 p03_h0.6_y0.png
+56/288 p03_h0.6_y1.png
+57/288 p03_h0.6_y2.png
+58/288 p03_h0.6_y3.png
+59/288 p03_h0.6_y4.png
+60/288 p03_h0.6_y5.png
+61/288 p03_h1.5_y0.png
+62/288 p03_h1.5_y1.png
+63/288 p03_h1.5_y2.png
+64/288 p03_h1.5_y3.png
+65/288 p03_h1.5_y4.png
+66/288 p03_h1.5_y5.png
+67/288 p03_h2.5_y0.png
+68/288 p03_h2.5_y1.png
+69/288 p03_h2.5_y2.png
+70/288 p03_h2.5_y3.png
+71/288 p03_h2.5_y4.png
+72/288 p03_h2.5_y5.png
+73/288 p04_h0.6_y0.png
+74/288 p04_h0.6_y1.png
+75/288 p04_h0.6_y2.png
+76/288 p04_h0.6_y3.png
+77/288 p04_h0.6_y4.png
+78/288 p04_h0.6_y5.png
+79/288 p04_h1.5_y0.png
+80/288 p04_h1.5_y1.png
+81/288 p04_h1.5_y2.png
+82/288 p04_h1.5_y3.png
+83/288 p04_h1.5_y4.png
+84/288 p04_h1.5_y5.png
+85/288 p04_h2.5_y0.png
+86/288 p04_h2.5_y1.png
+87/288 p04_h2.5_y2.png
+88/288 p04_h2.5_y3.png
+89/288 p04_h2.5_y4.png
+90/288 p04_h2.5_y5.png
+91/288 p05_h0.6_y0.png
+92/288 p05_h0.6_y1.png
+93/288 p05_h0.6_y2.png
+94/288 p05_h0.6_y3.png
+95/288 p05_h0.6_y4.png
+96/288 p05_h0.6_y5.png
+97/288 p05_h1.5_y0.png
+98/288 p05_h1.5_y1.png
+99/288 p05_h1.5_y2.png
+100/288 p05_h1.5_y3.png
+101/288 p05_h1.5_y4.png
+102/288 p05_h1.5_y5.png
+103/288 p05_h2.5_y0.png
+104/288 p05_h2.5_y1.png
+105/288 p05_h2.5_y2.png
+106/288 p05_h2.5_y3.png
+107/288 p05_h2.5_y4.png
+108/288 p05_h2.5_y5.png
+109/288 p06_h0.6_y0.png
+110/288 p06_h0.6_y1.png
+111/288 p06_h0.6_y2.png
+112/288 p06_h0.6_y3.png
+113/288 p06_h0.6_y4.png
+114/288 p06_h0.6_y5.png
+115/288 p06_h1.5_y0.png
+116/288 p06_h1.5_y1.png
+117/288 p06_h1.5_y2.png
+118/288 p06_h1.5_y3.png
+119/288 p06_h1.5_y4.png
+120/288 p06_h1.5_y5.png
+121/288 p06_h2.5_y0.png
+122/288 p06_h2.5_y1.png
+123/288 p06_h2.5_y2.png
+124/288 p06_h2.5_y3.png
+125/288 p06_h2.5_y4.png
+126/288 p06_h2.5_y5.png
+127/288 p07_h0.6_y0.png
+128/288 p07_h0.6_y1.png
+129/288 p07_h0.6_y2.png
+130/288 p07_h0.6_y3.png
+131/288 p07_h0.6_y4.png
+132/288 p07_h0.6_y5.png
+133/288 p07_h1.5_y0.png
+134/288 p07_h1.5_y1.png
+135/288 p07_h1.5_y2.png
+136/288 p07_h1.5_y3.png
+137/288 p07_h1.5_y4.png
+138/288 p07_h1.5_y5.png
+139/288 p07_h2.5_y0.png
+140/288 p07_h2.5_y1.png
+141/288 p07_h2.5_y2.png
+142/288 p07_h2.5_y3.png
+143/288 p07_h2.5_y4.png
+144/288 p07_h2.5_y5.png
+145/288 p08_h0.6_y0.png
+146/288 p08_h0.6_y1.png
+147/288 p08_h0.6_y2.png
+148/288 p08_h0.6_y3.png
+149/288 p08_h0.6_y4.png
+150/288 p08_h0.6_y5.png
+151/288 p08_h1.5_y0.png
+152/288 p08_h1.5_y1.png
+153/288 p08_h1.5_y2.png
+154/288 p08_h1.5_y3.png
+155/288 p08_h1.5_y4.png
+156/288 p08_h1.5_y5.png
+157/288 p08_h2.5_y0.png
+158/288 p08_h2.5_y1.png
+159/288 p08_h2.5_y2.png
+160/288 p08_h2.5_y3.png
+161/288 p08_h2.5_y4.png
+162/288 p08_h2.5_y5.png
+163/288 p09_h0.6_y0.png
+164/288 p09_h0.6_y1.png
+165/288 p09_h0.6_y2.png
+166/288 p09_h0.6_y3.png
+167/288 p09_h0.6_y4.png
+168/288 p09_h0.6_y5.png
+169/288 p09_h1.5_y0.png
+170/288 p09_h1.5_y1.png
+171/288 p09_h1.5_y2.png
+172/288 p09_h1.5_y3.png
+173/288 p09_h1.5_y4.png
+174/288 p09_h1.5_y5.png
+175/288 p09_h2.5_y0.png
+176/288 p09_h2.5_y1.png
+177/288 p09_h2.5_y2.png
+178/288 p09_h2.5_y3.png
+179/288 p09_h2.5_y4.png
+180/288 p09_h2.5_y5.png
+181/288 p10_h0.6_y0.png
+182/288 p10_h0.6_y1.png
+183/288 p10_h0.6_y2.png
+184/288 p10_h0.6_y3.png
+185/288 p10_h0.6_y4.png
+186/288 p10_h0.6_y5.png
+187/288 p10_h1.5_y0.png
+188/288 p10_h1.5_y1.png
+189/288 p10_h1.5_y2.png
+190/288 p10_h1.5_y3.png
+191/288 p10_h1.5_y4.png
+192/288 p10_h1.5_y5.png
+193/288 p10_h2.5_y0.png
+194/288 p10_h2.5_y1.png
+195/288 p10_h2.5_y2.png
+196/288 p10_h2.5_y3.png
+197/288 p10_h2.5_y4.png
+198/288 p10_h2.5_y5.png
+199/288 p11_h0.6_y0.png
+200/288 p11_h0.6_y1.png
+201/288 p11_h0.6_y2.png
+202/288 p11_h0.6_y3.png
+203/288 p11_h0.6_y4.png
+204/288 p11_h0.6_y5.png
+205/288 p11_h1.5_y0.png
+206/288 p11_h1.5_y1.png
+207/288 p11_h1.5_y2.png
+208/288 p11_h1.5_y3.png
+209/288 p11_h1.5_y4.png
+210/288 p11_h1.5_y5.png
+211/288 p11_h2.5_y0.png
+212/288 p11_h2.5_y1.png
+213/288 p11_h2.5_y2.png
+214/288 p11_h2.5_y3.png
+215/288 p11_h2.5_y4.png
+216/288 p11_h2.5_y5.png
+217/288 p12_h0.6_y0.png
+218/288 p12_h0.6_y1.png
+219/288 p12_h0.6_y2.png
+220/288 p12_h0.6_y3.png
+221/288 p12_h0.6_y4.png
+222/288 p12_h0.6_y5.png
+223/288 p12_h1.5_y0.png
+224/288 p12_h1.5_y1.png
+225/288 p12_h1.5_y2.png
+226/288 p12_h1.5_y3.png
+227/288 p12_h1.5_y4.png
+228/288 p12_h1.5_y5.png
+229/288 p12_h2.5_y0.png
+230/288 p12_h2.5_y1.png
+231/288 p12_h2.5_y2.png
+232/288 p12_h2.5_y3.png
+233/288 p12_h2.5_y4.png
+234/288 p12_h2.5_y5.png
+235/288 p13_h0.6_y0.png
+236/288 p13_h0.6_y1.png
+237/288 p13_h0.6_y2.png
+238/288 p13_h0.6_y3.png
+239/288 p13_h0.6_y4.png
+240/288 p13_h0.6_y5.png
+241/288 p13_h1.5_y0.png
+242/288 p13_h1.5_y1.png
+243/288 p13_h1.5_y2.png
+244/288 p13_h1.5_y3.png
+245/288 p13_h1.5_y4.png
+246/288 p13_h1.5_y5.png
+247/288 p13_h2.5_y0.png
+248/288 p13_h2.5_y1.png
+249/288 p13_h2.5_y2.png
+250/288 p13_h2.5_y3.png
+251/288 p13_h2.5_y4.png
+252/288 p13_h2.5_y5.png
+253/288 p14_h0.6_y0.png
+254/288 p14_h0.6_y1.png
+255/288 p14_h0.6_y2.png
+256/288 p14_h0.6_y3.png
+257/288 p14_h0.6_y4.png
+258/288 p14_h0.6_y5.png
+259/288 p14_h1.5_y0.png
+260/288 p14_h1.5_y1.png
+261/288 p14_h1.5_y2.png
+262/288 p14_h1.5_y3.png
+263/288 p14_h1.5_y4.png
+264/288 p14_h1.5_y5.png
+265/288 p14_h2.5_y0.png
+266/288 p14_h2.5_y1.png
+267/288 p14_h2.5_y2.png
+268/288 p14_h2.5_y3.png
+269/288 p14_h2.5_y4.png
+270/288 p14_h2.5_y5.png
+271/288 p15_h0.6_y0.png
+272/288 p15_h0.6_y1.png
+273/288 p15_h0.6_y2.png
+274/288 p15_h0.6_y3.png
+275/288 p15_h0.6_y4.png
+276/288 p15_h0.6_y5.png
+277/288 p15_h1.5_y0.png
+278/288 p15_h1.5_y1.png
+279/288 p15_h1.5_y2.png
+280/288 p15_h1.5_y3.png
+281/288 p15_h1.5_y4.png
+282/288 p15_h1.5_y5.png
+283/288 p15_h2.5_y0.png
+284/288 p15_h2.5_y1.png
+285/288 p15_h2.5_y2.png
+286/288 p15_h2.5_y3.png
+287/288 p15_h2.5_y4.png
+288/288 p15_h2.5_y5.png
+kept 244, dropped 44 (LPIPS threshold 0.276)
+photos 1617 train / 0 held out; scene scale 14.50
+normalised: 1 unit = 6.657 world units; extent 2.18
+pseudo-views: 486
+step 22500/30000  splats 2,000,000  photo 0.1468  alpha 0.0014  depth 0.1864  normal 0.6912  normal_prior 0.4396  pseudo 0.0311  0.051s/step  eta(stop) 6.3 min
+step 23000/30000  splats 2,000,000  photo 0.1474  alpha 0.0014  depth 0.1841  normal 0.6883  normal_prior 0.4458  pseudo 0.0317  0.049s/step  eta(stop) 5.8 min
+step 23500/30000  splats 2,000,000  photo 0.1476  alpha 0.0013  depth 0.1894  normal 0.6922  normal_prior 0.4442  pseudo 0.0323  0.050s/step  eta(stop) 5.4 min
+step 24000/30000  splats 2,000,000  photo 0.1508  alpha 0.0021  depth 0.2062  normal 0.6888  normal_prior 0.4354  pseudo 0.0320  0.050s/step  eta(stop) 5.0 min
+step 24500/30000  splats 2,000,000  photo 0.1440  alpha 0.0019  depth 0.1736  normal 0.6814  normal_prior 0.4068  pseudo 0.0318  0.049s/step  eta(stop) 4.5 min
+step 25000/30000  splats 2,000,000  photo 0.1484  alpha 0.0018  depth 0.1980  normal 0.6888  normal_prior 0.4182  pseudo 0.0317  0.049s/step  eta(stop) 4.1 min
+step 25500/30000  splats 2,000,000  photo 0.1477  alpha 0.0014  depth 0.1732  normal 0.6926  normal_prior 0.4236  pseudo 0.0314  0.050s/step  eta(stop) 3.7 min
+step 26000/30000  splats 2,000,000  photo 0.1467  alpha 0.0013  depth 0.1799  normal 0.6856  normal_prior 0.4194  pseudo 0.0316  0.049s/step  eta(stop) 3.3 min
+step 26500/30000  splats 2,000,000  photo 0.1507  alpha 0.0015  depth 0.1929  normal 0.6836  normal_prior 0.4254  pseudo 0.0316  0.049s/step  eta(stop) 2.9 min
+step 27000/30000  splats 2,000,000  photo 0.1422  alpha 0.0015  depth 0.1651  normal 0.6820  normal_prior 0.4255  pseudo 0.0310  0.049s/step  eta(stop) 2.5 min
+step 27500/30000  splats 2,000,000  photo 0.1458  alpha 0.0012  depth 0.1852  normal 0.6785  normal_prior 0.4151  pseudo 0.0313  0.049s/step  eta(stop) 2.1 min
+step 28000/30000  splats 2,000,000  photo 0.1498  alpha 0.0018  depth 0.1786  normal 0.6819  normal_prior 0.4131  pseudo 0.0311  0.049s/step  eta(stop) 1.6 min
+step 28500/30000  splats 2,000,000  photo 0.1475  alpha 0.0012  depth 0.2055  normal 0.6843  normal_prior 0.4336  pseudo 0.0308  0.049s/step  eta(stop) 1.2 min
+step 29000/30000  splats 2,000,000  photo 0.1476  alpha 0.0017  depth 0.2191  normal 0.6786  normal_prior 0.4334  pseudo 0.0312  0.049s/step  eta(stop) 0.8 min
+step 29500/30000  splats 2,000,000  photo 0.1439  alpha 0.0014  depth 0.2097  normal 0.6750  normal_prior 0.4191  pseudo 0.0313  0.049s/step  eta(stop) 0.4 min
+step 30000/30000  splats 2,000,000  photo 0.1488  alpha 0.0014  depth 0.1655  normal 0.6788  normal_prior 0.4089  pseudo 0.0308  0.049s/step  eta(stop) 0.0 min
+saved work/run_full/ckpt_030000.pt (1,877,857 splats in PLY)
+/home/igazi2/miniforge3/envs/gsplat/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/igazi2/miniforge3/envs/gsplat/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+held-out photos: PSNR (colour fit) all nan, non-sky nan
+{
+ "old": {
+  "psnr_all": 21.947022466236735,
+  "psnr_nonsky": 21.74563356690806,
+  "n": 203
+ },
+ "new": {
+  "psnr_all": 21.809409860319693,
+  "psnr_nonsky": 21.779181447522394,
+  "n": 203
+ },
+ "new_without_sky": {
+  "psnr_all": 16.658021903390367,
+  "psnr_nonsky": 20.80599261504676,
+  "n": 203
+ },
+ "splats": {
+  "old": 1999022,
+  "new": 1877857
+ }
+}
+STAGES_DONE
